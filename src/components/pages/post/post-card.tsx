@@ -1,4 +1,3 @@
-import NextImage from "next/image"
 import NextLink from "next/link"
 import * as React from "react"
 
@@ -6,6 +5,7 @@ import { cn } from "cn"
 
 import { PostMetaInfo } from "@/components/pages/post/post-meta-info"
 import { PostTagList } from "@/components/pages/post/post-tag-list"
+import { ResponsiveImage } from "@/components/responsive-image"
 import { VStack } from "@/components/ui/layout"
 import { TextLink, TwemojifyText } from "@/components/ui/my"
 import { type PostMeta } from "@/lib/content"
@@ -42,7 +42,7 @@ export function PostCard({ post, titleAs: Title = "h2", className, ...props }: P
             "md:aspect-5/4"
           )}
         >
-          <NextImage
+          <ResponsiveImage
             src={image}
             alt=""
             fill

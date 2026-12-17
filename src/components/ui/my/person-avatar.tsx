@@ -1,7 +1,6 @@
-import NextImage from "next/image"
-
 import { cn } from "cn"
 
+import { ResponsiveImage } from "@/components/responsive-image"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/shadcn/avatar"
 
 const personAvatarSizes = {
@@ -47,10 +46,11 @@ export function PersonAvatar({ name, src, size = "md", className }: PersonAvatar
     >
       {src && (
         <AvatarImage
+          keepMounted
           src={src}
           alt=""
           className={cn("object-cover", variant.content)}
-          render={<NextImage src={src} alt="" fill sizes={variant.imageSizes} />}
+          render={<ResponsiveImage src={src} alt="" fill sizes={variant.imageSizes} />}
         />
       )}
 

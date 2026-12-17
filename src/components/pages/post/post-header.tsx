@@ -1,10 +1,10 @@
-import NextImage from "next/image"
 import * as React from "react"
 
 import { cn } from "cn"
 
 import { PostMetaInfo } from "@/components/pages/post/post-meta-info"
 import { PostTagList } from "@/components/pages/post/post-tag-list"
+import { ResponsiveImage } from "@/components/responsive-image"
 import { VStack } from "@/components/ui/layout"
 import { TwemojifyText } from "@/components/ui/my"
 import { type Post } from "@/lib/content"
@@ -48,7 +48,7 @@ export function PostHeader({ post, className, ...props }: PostHeaderProps) {
           data-slot="post-header-cover"
           className="relative aspect-2/1 w-full min-w-0 overflow-hidden rounded-2xl border bg-muted shadow-xs"
         >
-          <NextImage
+          <ResponsiveImage
             src={post.cover}
             alt=""
             fill

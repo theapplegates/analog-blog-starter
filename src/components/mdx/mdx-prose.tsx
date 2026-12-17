@@ -23,6 +23,7 @@ import {
 } from "@/components/mdx/mdx-table"
 import { MdxDel, MdxEm, MdxParagraph, MdxStrong } from "@/components/mdx/mdx-text"
 import { Timeline } from "@/components/mdx/timeline"
+import { ResponsiveImage } from "@/components/responsive-image"
 import { Kbd } from "@/components/ui/shadcn/kbd"
 
 const mdxComponents = {
@@ -59,6 +60,7 @@ const mdxComponents = {
   figure: MdxCodeBlock,
 
   img: MdxImage,
+  ResponsiveImage,
 
   Kbd,
   GithubAlert,

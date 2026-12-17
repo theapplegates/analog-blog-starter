@@ -1,7 +1,8 @@
-import NextImage from "next/image"
 import * as React from "react"
 
 import { cn } from "cn"
+
+import { ResponsiveImage } from "@/components/responsive-image"
 
 type MdxImageProps = Omit<React.ComponentPropsWithoutRef<"img">, "src"> & {
   src?: string
@@ -86,7 +87,7 @@ export function MdxImage({
 
   return (
     <figure data-slot="mdx-image-figure" className="flex min-w-0 flex-col items-center">
-      <NextImage
+      <ResponsiveImage
         src={src}
         alt={alt}
         width={parsedWidth}

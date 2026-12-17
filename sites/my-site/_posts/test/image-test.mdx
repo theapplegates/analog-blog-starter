@@ -78,7 +78,10 @@ The following image intentionally uses an empty alt value. It should render with
 Use an explicit MDX figure when a caption needs formatting such as emphasis, inline code, or a link.
 
 <figure>
-  <img
+  <ResponsiveImage
+    width={1200}
+    height={675}
+    sizes="(max-width: 768px) 100vw, 768px"
     src="https://placehold.co/1200x675/png?text=Rich+Caption"
     alt="A placeholder diagram demonstrating a rich MDX caption"
   />

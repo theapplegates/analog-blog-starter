@@ -1,5 +1,4 @@
-import NextImage from "next/image"
-
+import { ResponsiveImage } from "@/components/responsive-image"
 import { HomeLink } from "@/components/site/home-link"
 import { siteConfig } from "@/lib/config"
 
@@ -12,10 +11,11 @@ export function SiteLogo() {
     >
       {siteConfig.header.logo && (
         <span className="relative size-7 shrink-0 overflow-hidden rounded-md ring-1 ring-border/70">
-          <NextImage
+          <ResponsiveImage
             src={siteConfig.header.logo}
             alt=""
             fill
+            sizes="28px"
             style={{ objectFit: "cover" }}
             priority
           />

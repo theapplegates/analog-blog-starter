@@ -1,10 +1,10 @@
-import NextImage from "next/image"
 import NextLink from "next/link"
 import * as React from "react"
 
 import { IconArrowRight } from "@tabler/icons-react"
 import { cn } from "cn"
 
+import { ResponsiveImage } from "@/components/responsive-image"
 import { TextLink, TwemojifyText } from "@/components/ui/my"
 import { siteConfig } from "@/lib/config"
 import { type AuthorMeta, type PostMeta } from "@/lib/content"
@@ -97,7 +97,7 @@ function RecentArticleCard({ post }: RecentArticleCardProps) {
             "focus-visible:ring-[3px] focus-visible:ring-ring/50"
           )}
         >
-          <NextImage
+          <ResponsiveImage
             src={post.cover}
             alt=""
             fill
